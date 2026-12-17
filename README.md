@@ -10,7 +10,7 @@ Published by [Digital Hunch](https://digital-hunch.com/), a marketing-as-a-servi
 
 **The whole workspace** (recommended: the skills read and write the folder layout):
 
-1. Clone the repo and open it in Claude Code. The root `CLAUDE.md` loads automatically.
+1. Click **Use this template** (or clone the repo) and open it in Claude Code. The root `CLAUDE.md` loads automatically.
 2. Replace the company block at the bottom of `CLAUDE.md`.
 3. Fill `marketing/context/` by hand, or say "create the marketing context from this intake" and let `marketing-context-create` build it.
 4. Write the first `marketing/now.md`. The agent reads it first in every session.
