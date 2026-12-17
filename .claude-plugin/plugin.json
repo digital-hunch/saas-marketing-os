@@ -1,0 +1,7 @@
+{
+  "name": "saas-marketing-skills",
+  "description": "Two Claude Code skills that build and maintain the marketing context of a B2B SaaS company. From the saas-marketing-os workspace by Digital Hunch.",
+  "version": "0.1.0",
+  "author": { "name": "Digital Hunch", "url": "https://digital-hunch.com/" },
+  "skills": "./.claude/skills"
+}

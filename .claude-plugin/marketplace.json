@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "saas-marketing-os",
+  "description": "A marketing workspace for one B2B SaaS company, run with Claude Code, by Digital Hunch.",
+  "owner": { "name": "Digital Hunch", "url": "https://digital-hunch.com/" },
+  "plugins": [
+    {
+      "name": "saas-marketing-skills",
+      "description": "Two skills that build and maintain the marketing context of a B2B SaaS company.",
+      "source": "./",
+      "category": "marketing"
+    }
+  ]
+}

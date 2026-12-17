@@ -1,0 +1,22 @@
+# OS and language noise
+.DS_Store
+__pycache__/
+*.pyc
+
+# Personal working files: never shared
+personal/
+
+# Local Claude Code state. settings.local.json often holds tokens and
+# per-machine permissions.
+.claude/settings.local.json
+
+# Secrets and per-machine config
+.env
+.env.*
+agency/scripts/repos.env
+
+# Data pulls inside your marketing folder: customer lists, call indexes,
+# analytics exports. They hold other people's data; keep them out of git.
+marketing/**/*.csv
+marketing/**/*.xlsx
+marketing/**/exports/
