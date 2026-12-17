@@ -4,7 +4,7 @@ A marketing workspace for one B2B SaaS company, run with Claude Code: the folder
 
 Published by [Digital Hunch](https://digital-hunch.com/), a marketing-as-a-service agency for B2B SaaS. Everything here is what we run on client projects, with client data taken out.
 
-**Status: 0.1.0, pre-release.** The workspace structure and the two context skills are here. More skills are added with each release.
+**Status: 0.1.0.** The workspace structure and the two context skills are here. More skills are added with each release.
 
 ## Quick start
 

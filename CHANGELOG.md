@@ -2,7 +2,7 @@
 
 Skill versions live in each `SKILL.md` under `metadata.version`. This file tracks the repository as a whole.
 
-## 0.1.0 — unreleased
+## 0.1.0 — 2026-12-17
 
 First public release.
 
