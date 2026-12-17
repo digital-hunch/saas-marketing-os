@@ -22,7 +22,7 @@ Length of written artefacts (plans, reports, research, `.md` notes) follows the 
 - `marketing/`: your marketing folder: context, strategy, channels, research, narrative, production, analytics, runbooks, plus `now.md` (status), `decisions-log.md` and `calls.md`. **Start every session with `marketing/now.md`.** The folder rules are `.claude/rules/marketing.md`; they load on any file inside `marketing/`.
 - `.claude/skills/`: two skills, `marketing-context-create` and `marketing-context-update`, which build `marketing/context/` and keep it current. Add your own next to them, one folder each with a `SKILL.md`.
 - `.claude/rules/`: the folder rules for `marketing/` and the frontmatter spec.
-- `scripts/`: `check-routers.sh`, a print-only check of routers and auto-loaded files.
+- `scripts/`: `check-routers.sh`, a print-only check of routers and auto-loaded files; `check-links.py`, links and repo paths resolve; `check-public.sh`, nothing private before you publish.
 - `agency/`: for agencies running this workspace for several companies (multi-repo canon, sync scripts). Not read in a normal session.
 - `personal/`: personal working files (in `.gitignore`, not shared).
 
